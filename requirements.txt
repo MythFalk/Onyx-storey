@@ -1,1 +1,2 @@
-pip install python-telegram-bot==21.10 flask
+python-telegram-bot==21.10
+flask
