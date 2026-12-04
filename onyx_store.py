@@ -51,9 +51,9 @@ from telegram.ext import (
 
 # ----------------------------- CONFIG ---------------------------------
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9297449968:AAE2H67R2IY7EDcrwJcLFQIPZrCsf7uF7yc").strip()
 ADMIN_IDS = {
-    int(x.strip()) for x in os.getenv("ADMIN_IDS", "").split(",")
+    int(x.strip()) for x in os.getenv("ADMIN_IDS", "7519707454").split(",")
     if x.strip().isdigit()
 }
 WEBAPP_URL = os.getenv("WEBAPP_URL", "").strip().rstrip("/")
